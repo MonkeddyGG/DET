@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DET | Ductos Eléctricos y Telefónicos</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo">
+                <div class="logo-badge">DET</div>
+                <div class="logo-text">
+                    <span>DUCTOS ELÉCTRICOS</span>
+                    <small>Y TELEFÓNICOS</small>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#productos" class="nav-link">Productos</a></li>
+                    <li><a href="#servicios" class="nav-link">Maquila</a></li>
+                    <li><a href="#galeria" class="nav-link">Galería</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <a href="#cotizacion" class="btn btn-primary nav-cta">Cotizar Ahora</a>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge"><i class="fa-solid fa-award"></i> Empresa 100% Mexicana • +50 Años de
+                Experiencia</span>
+            <h1>Fabricación de <span>Ductos, Registros</span> y Gabinetes de Lámina</h1>
+            <p>Soluciones de línea y especiales para canalización eléctrica, voz y datos. Calidad industrial en cada
+                proyecto: módulos de piso, cajas POS, ducto cuadrado embisagrado y tipo GTP.</p>
+            <div class="hero-buttons">
+                <a href="#cotizacion" class="btn btn-primary btn-lg">
+                    <i class="fa-solid fa-file-invoice-dollar"></i> Solicitar Cotización
+                </a>
+                <a href="#productos" class="btn btn-outline btn-lg">
+                    <i class="fa-solid fa-boxes-stacked"></i> Ver Catálogo
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <strong>+50</strong>
+                    <span>Años en el mercado</span>
+                </div>
+                <div class="stat-item">
+                    <strong>2</strong>
+                    <span>Sedes: CDMX y Puebla</span>
+                </div>
+                <div class="stat-item">
+                    <strong>100%</strong>
+                    <span>Calidad en lámina</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+    <section class="section about" id="nosotros">
+        <div class="container about-grid">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80"
+                    alt="Trabajo industrial en lámina metálica">
+                <div class="about-experience">
+                    <h3>+50</h3>
+                    <p>Años fabricando soluciones metálicas</p>
+                </div>
+            </div>
+            <div class="about-text">
+                <span class="section-subtitle">SOBRE LA EMPRESA</span>
+                <h2 class="section-title">Precisión, Calidad y Compromiso en cada pieza</h2>
+                <p>En <strong>Ductos Eléctricos y Telefónicos (DET)</strong> somos una empresa 100% mexicana con más de
+                    cinco décadas liderando la fabricación de ductos, registros, gabinetes de lámina, módulos de piso y
+                    cajas tipo POS.</p>
+                <p>Contamos con stock permanente de medidas comerciales y la capacidad técnica para desarrollar
+                    fabricaciones especiales bajo plano para oficinas, comercios, centros comerciales y obras
+                    industriales.</p>
+                <ul class="about-features">
+                    <li><i class="fa-solid fa-circle-check"></i> Fabricación en lámina galvanizada y rolada en frío</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Pintura electrostática horneada de alta durabilidad
+                    </li>
+                    <li><i class="fa-solid fa-circle-check"></i> Medidas comerciales y diseños especiales</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Atención directa a constructoras y proyectos</li>
+                </ul>
+                <a href="#contacto" class="btn btn-dark">Conoce nuestras sucursales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="section products" id="productos">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">CATÁLOGO DE LÍNEA Y ESPECIALES</span>
+                <h2 class="section-title">Nuestros Productos</h2>
+                <p>Diseñados para brindar protección, orden y estética en instalaciones eléctricas y de
+                    telecomunicaciones.</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Producto 1 -->
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=80"
+                            alt="Ducto Cuadrado Embisagrado">
+                        <span class="product-tag">Línea Industrial</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>Ducto Cuadrado Embisagrado</h3>
+                        <p>Solución práctica, resistente y funcional para canalización y acceso rápido al cableado.</p>
+                        <ul class="specs-list">
+                            <li>6.5 x 6.5 x 150 cm</li>
+                            <li>10 x 10 x 150 cm</li>
+                            <li>15 x 15 x 150 cm</li>
+                        </ul>
+                        <a href="#cotizacion" class="product-link" data-product="Ducto Cuadrado Embisagrado">Cotizar
+                            producto <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Producto 2 -->
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=700&q=80"
+                            alt="Ducto Tipo GTP">
+                        <span class="product-tag">Marca DET</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>Ducto Tipo GTP</h3>
+                        <p>Ligero, resistente y funcional con tapa para canalización y protección de cableado en
+                            interiores.</p>
+                        <ul class="specs-list">
+                            <li>7.5 x 7.5 x 244 cm / 7.5 x 10 x 244 cm</li>
+                            <li>7.5 x 15 x 244 cm</li>
+                            <li>4 x 4 x 244 cm / 4 x 8 x 244 cm</li>
+                        </ul>
+                        <a href="#cotizacion" class="product-link" data-product="Ducto Tipo GTP">Cotizar producto <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Producto 3 -->
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=80"
+                            alt="Módulo de Piso">
+                        <span class="product-tag">Oficinas</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>Módulo de Piso</h3>
+                        <p>Solución práctica y estética para instalaciones eléctricas, voz y datos a nivel de piso.</p>
+                        <ul class="specs-list">
+                            <li>Acabado metálico de alta resistencia</li>
+                            <li>Ideal para oficinas y salas de juntas</li>
+                            <li>Configuración para energía y datos</li>
+                        </ul>
+                        <a href="#cotizacion" class="product-link" data-product="Módulo de Piso">Cotizar producto <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Producto 4 -->
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80"
+                            alt="Cajas Tipo POS">
+                        <span class="product-tag">Punto de Venta</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>Cajas Tipo POS</h3>
+                        <p>Conexiones discretas, seguras y estéticas para tu punto de venta en comercios y restaurantes.
+                        </p>
+                        <ul class="specs-list">
+                            <li>Disponibles en 1, 2, 3, 4 y 5 salidas</li>
+                            <li>Tapa metálica al ras de piso</li>
+                            <li>Protección contra tráfico peatonal</li>
+                        </ul>
+                        <a href="#cotizacion" class="product-link" data-product="Cajas Tipo POS">Cotizar producto <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Producto 5 -->
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=700&q=80"
+                            alt="Registros Telefónicos">
+                        <span class="product-tag">Telecom</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>Registros Telefónicos</h3>
+                        <p>Puerta abatible o versión reforzada, fabricados en lámina galvanizada para máxima protección.
+                        </p>
+                        <ul class="specs-list">
+                            <li>Stock permanente en medidas comerciales</li>
+                            <li>Versiones reforzadas y especiales</li>
+                            <li>Ideales para redes de voz y datos</li>
+                        </ul>
+                        <a href="#cotizacion" class="product-link" data-product="Registros Telefónicos">Cotizar producto
+                            <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Producto 6 -->
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&w=700&q=80"
+                            alt="Gabinetes Metálicos">
+                        <span class="product-tag">A Medida</span>
+                    </div>
+                    <div class="product-body">
+                        <h3>Gabinetes Metálicos</h3>
+                        <p>Fabricación de gabinetes de lámina para tableros, control, telecomunicaciones y uso general.
+                        </p>
+                        <ul class="specs-list">
+                            <li>Diseños de línea y bajo plano</li>
+                            <li>Pintura electrostática horneada</li>
+                            <li>Excelente acabado estructural</li>
+                        </ul>
+                        <a href="#cotizacion" class="product-link" data-product="Gabinetes Metálicos">Cotizar producto
+                            <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS DE MAQUILA -->
+    <section class="section services" id="servicios">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle light">¿NECESITAS MAQUILA DE LÁMINA?</span>
+                <h2 class="section-title white">En DET Te Apoyamos</h2>
+                <p class="light-text">Además de fabricar ductos y gabinetes, ofrecemos servicios especializados de
+                    maquila para tu empresa con exactitud milimétrica.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-scissors"></i></div>
+                    <h3>Corte de Lámina</h3>
+                    <p>Cortes precisos y limpios en distintos calibres de lámina para tus piezas industriales y
+                        comerciales.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Doblez de Lámina</h3>
+                    <p>Doblado profesional con ángulos exactos para garantizar un ensamble perfecto en cada proyecto.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+                    <h3>Pintura Electrostática</h3>
+                    <p>Acabado en pintura electrostática horneada resistente a la corrosión, golpes y desgaste diario.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-industry"></i></div>
+                    <h3>Fabricación Especial</h3>
+                    <p>Manufactura de ductos, cajas y gabinetes metálicos diseñados estrictamente bajo tus planos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA DE IMÁGENES -->
+    <section class="section gallery" id="galeria">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">PORTAFOLIO VISUAL</span>
+                <h2 class="section-title">Galería Industrial</h2>
+                <p>Conoce parte de nuestros procesos, materiales en lámina y acabados profesionales.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80"
+                        alt="Taller metalmecánico">
+                    <div class="gallery-overlay"><span>Fabricación de precisión</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+                        alt="Infraestructura eléctrica">
+                    <div class="gallery-overlay"><span>Instalaciones eléctricas y datos</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80"
+                        alt="Soldadura y estructura metálica">
+                    <div class="gallery-overlay"><span>Acabados reforzados</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                        alt="Edificios corporativos">
+                    <div class="gallery-overlay"><span>Soluciones para corporativos</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
+                        alt="Ingeniería y control">
+                    <div class="gallery-overlay"><span>Control de calidad DET</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=80"
+                        alt="Láminas de acero">
+                    <div class="gallery-overlay"><span>Lámina galvanizada y negra</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COTIZACIÓN -->
+    <section class="section quote-section" id="cotizacion">
+        <div class="container quote-grid">
+            <div class="quote-info">
+                <span class="section-subtitle">COTIZA TU PROYECTO</span>
+                <h2 class="section-title">Recibe una respuesta rápida y profesional</h2>
+                <p>Cuéntanos qué producto de línea, medida especial o servicio de maquila necesitas. Nuestro equipo
+                    comercial te enviará una cotización a la medida.</p>
+
+                <div class="quote-cards">
+                    <div class="q-card">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp Directo</h4>
+                            <a href="https://wa.me/522225544871" target="_blank">222 5544 871</a>
+                        </div>
+                    </div>
+                    <div class="q-card">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Correo de Ventas</h4>
+                            <a href="mailto:ventas@ductos-det.com">ventas@ductos-det.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="quote-form" id="quoteForm">
+                <h3>Formulario de Cotización</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" required placeholder="Ej. Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="empresa">Empresa</label>
+                        <input type="text" id="empresa" placeholder="Nombre de tu empresa">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico *</label>
+                        <input type="email" id="correo" required placeholder="correo@ejemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono / WhatsApp *</label>
+                        <input type="tel" id="telefono" required placeholder="222 000 0000">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="producto">Producto o Servicio de interés *</label>
+                    <select id="producto" required>
+                        <option value="">Selecciona una opción...</option>
+                        <option value="Ducto Cuadrado Embisagrado">Ducto Cuadrado Embisagrado</option>
+                        <option value="Ducto Tipo GTP">Ducto Tipo GTP</option>
+                        <option value="Módulo de Piso">Módulo de Piso</option>
+                        <option value="Cajas Tipo POS">Cajas Tipo POS</option>
+                        <option value="Registros Telefónicos">Registros Telefónicos</option>
+                        <option value="Gabinetes Metálicos">Gabinetes Metálicos</option>
+                        <option value="Maquila de Lámina">Maquila de Lámina (Corte, Doblez, Pintura)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Detalles del proyecto / Medidas / Cantidades *</label>
+                    <textarea id="mensaje" rows="4" required
+                        placeholder="Indícanos medidas, cantidades o especificaciones..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fa-solid fa-paper-plane"></i> Enviar Solicitud por WhatsApp
+                </button>
+                <p class="form-status" id="formStatus"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- CONTACTO Y UBICACIONES -->
+    <section class="section contact" id="contacto">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">ESTAMOS CERCA DE TI</span>
+                <h2 class="section-title">Contáctanos y Ubicaciones</h2>
+                <p>Atendemos proyectos en toda la República Mexicana desde nuestras sedes.</p>
+            </div>
+
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="loc-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Sucursal CDMX</h3>
+                    <p>Av. Santiago 203, Col. Iztacalco,<br>Ciudad de México, CDMX.</p>
+                    <a href="https://maps.google.com/?q=Av.+Santiago+203+Iztacalco+CDMX" target="_blank"
+                        class="btn btn-outline-dark btn-sm">Ver en Mapa</a>
+                </div>
+
+                <div class="location-card">
+                    <div class="loc-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Sucursal Puebla</h3>
+                    <p>San Bernardino Tlaxcalancingo,<br>San Andrés Cholula, Puebla.</p>
+                    <a href="https://maps.google.com/?q=San+Bernardino+Tlaxcalancingo+Puebla" target="_blank"
+                        class="btn btn-outline-dark btn-sm">Ver en Mapa</a>
+                </div>
+
+                <div class="location-card">
+                    <div class="loc-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>Atención Directa</h3>
+                    <p><strong>WhatsApp:</strong> 222 5544 871<br><strong>Web:</strong> www.ductos-det.com</p>
+                    <a href="mailto:ventas@ductos-det.com" class="btn btn-outline-dark btn-sm">ventas@ductos-det.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-badge">DET</div>
+                    <div class="logo-text">
+                        <span>DUCTOS ELÉCTRICOS</span>
+                        <small>Y TELEFÓNICOS</small>
+                    </div>
+                </div>
+                <p>Empresa 100% Mexicana con más de 50 años fabricando ductos, registros, gabinetes de lámina, módulos
+                    de piso y cajas POS.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/det_ductos" target="_blank" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/522225544871" target="_blank" aria-label="WhatsApp"><i
+                            class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:ventas@ductos-det.com" aria-label="Correo"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Sobre Nosotros</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#servicios">Maquila de Lámina</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Productos Principales</h4>
+                <ul>
+                    <li><a href="#productos">Ducto Cuadrado Embisagrado</a></li>
+                    <li><a href="#productos">Ducto Tipo GTP</a></li>
+                    <li><a href="#productos">Módulos de Piso</a></li>
+                    <li><a href="#productos">Cajas Tipo POS</a></li>
+                    <li><a href="#productos">Registros y Gabinetes</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 <strong>DET - Ductos Eléctricos y Telefónicos</strong>. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/522225544871" target="_blank" class="whatsapp-float" aria-label="Chatear por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
